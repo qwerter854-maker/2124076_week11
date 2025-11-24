@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ko">
+<head>
+    <meta charset="utf-8">
+    <title>팀 구성 및 역할</title>
+    <style>
+        body { font-family: "Malgun Gothic", sans-serif; margin: 40px; }
+        a { text-decoration: none; color: #4a148c; }
+        a:hover { text-decoration: underline; }
+        h1 { font-size: 28px; margin-bottom: 20px; }
+        h2 { font-size: 20px; margin: 24px 0 12px; }
+        .back { margin-bottom: 20px; }
+        .line { border-top: 1px solid #ccc; margin: 10px 0 30px; }
+        .team-card {
+            border: 1px solid #ddd;
+            padding: 10px 14px;
+            margin-bottom: 6px;
+            background: #fafafa;
+        }
+    </style>
+</head>
+<body>
+    <div class="back">
+        <a href="{{ url_for('main_page') }}">메인으로 돌아가기</a>
+    </div>
+
+    <h1>팀 구성 및 역할</h1>
+    <div class="line"></div>
+
+    <h2>팀원 구성</h2>
+
+    {% for member in team %}
+    <div class="team-card">
+        <strong>{{ member.name }}</strong> - {{ member.role }}
+    </div>
+    {% endfor %}
+</body>
+</html>

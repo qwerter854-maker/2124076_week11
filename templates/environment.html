@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ko">
+<head>
+    <meta charset="utf-8">
+    <title>구현환경</title>
+    <style>
+        body { font-family: "Malgun Gothic", sans-serif; margin: 40px; }
+        a { text-decoration: none; color: #4a148c; }
+        a:hover { text-decoration: underline; }
+        h1 { font-size: 28px; margin-bottom: 20px; }
+        h2 { font-size: 20px; margin: 24px 0 12px; }
+        .back { margin-bottom: 20px; }
+        .line { border-top: 1px solid #ccc; margin: 10px 0 30px; }
+        ul { margin-left: 20px; }
+    </style>
+</head>
+<body>
+    <div class="back">
+        <a href="{{ url_for('main_page') }}">메인으로 돌아가기</a>
+    </div>
+
+    <h1>구현환경</h1>
+    <div class="line"></div>
+
+    <h2>구현 환경</h2>
+    <ul>
+        <li><strong>Frontend:</strong> Kotlin,YOLOv8,UI</li>
+        <li><strong>Backend:</strong> API, Firebase</li>
+        <li><strong>Runtime:</strong> Android OS, 외부 api 서버 , Firebase 서버</li>
+        <li><strong>Deploy:</strong> Firebase Cloud</li>
+    </ul>
+</body>
+</html>

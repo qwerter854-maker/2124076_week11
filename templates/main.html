@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ko">
+<head>
+    <meta charset="utf-8">
+    <title>시각 장애인 어플</title>
+    <style>
+        body { font-family: "Malgun Gothic", sans-serif; margin: 40px; }
+        a { text-decoration: none; color: #4a148c; }
+        a:hover { text-decoration: underline; }
+        .nav { border-bottom: 1px solid #ccc; padding-bottom: 10px; margin-bottom: 30px; }
+        .nav a { margin-right: 16px; font-size: 14px; }
+        h1 { font-size: 28px; margin-bottom: 20px; }
+        h2 { font-size: 20px; margin: 24px 0 12px; }
+        .team-card {
+            border: 1px solid #ddd;
+            padding: 10px 14px;
+            margin-bottom: 6px;
+            background: #fafafa;
+        }
+        .api-list a { display: block; margin-bottom: 4px; }
+    </style>
+</head>
+<body>
+    <h1>시각 장애인 어플</h1>
+
+    <div class="nav">
+        <a href="{{ url_for('main_page') }}">메인</a>
+        <a href="{{ url_for('subject_page') }}">작품주제</a>
+        <a href="{{ url_for('rationale_page') }}">실용적 근거</a>
+        <a href="{{ url_for('features_page') }}">핵심기능</a>
+        <a href="{{ url_for('environment_page') }}">구현환경</a>
+        <a href="{{ url_for('team_page') }}">팀 구성 및 역할</a>
+    </div>
+
+    <h2>프로젝트 요약</h2>
+    <p>본 저장소는 캡스톤 프로젝트 단일 소개 페이지와 API를 제공합니다.</p>
+
+    <h2>팀원 구성</h2>
+    {% for member in team %}
+    <div class="team-card">
+        <strong>{{ member.name }}</strong> - {{ member.role }}
+    </div>
+        {% endfor %}
+</body>
+</html>

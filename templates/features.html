@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ko">
+<head>
+    <meta charset="utf-8">
+    <title>핵심기능</title>
+    <style>
+        body { font-family: "Malgun Gothic", sans-serif; margin: 40px; }
+        a { text-decoration: none; color: #4a148c; }
+        a:hover { text-decoration: underline; }
+        h1 { font-size: 28px; margin-bottom: 20px; }
+        h2 { font-size: 20px; margin: 24px 0 12px; }
+        .back { margin-bottom: 20px; }
+        .line { border-top: 1px solid #ccc; margin: 10px 0 30px; }
+        ul { margin-left: 20px; }
+    </style>
+</head>
+<body>
+    <div class="back">
+        <a href="{{ url_for('main_page') }}">메인으로 돌아가기</a>
+    </div>
+
+    <h1>핵심기능</h1>
+    <div class="line"></div>
+
+    <h2>주요 기능 목록</h2>
+    <ul>
+        <li>도보 네비게이션 기능</li>
+        <li>고지서 AI 요약기능</li>
+        <li>손 감각 훈련 기능</li>
+        <li>화폐/바코드 인식 기능</li>
+        <li>의상 색상 코디 리더기능</li>
+        <li>보호자 페이지 기능</li>
+    </ul>
+</body>
+</html>
